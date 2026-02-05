@@ -1,0 +1,74 @@
+# Python-generated files
+/agent-assist-backend/__pycache__/
+/agent-assist-backend/*.py[oc]
+/agent-assist-backend/build/
+/agent-assist-backend/dist/
+/agent-assist-backend/wheels/
+/agent-assist-backend/*.egg-info
+
+# Virtual environments
+/agent-assist-backend/.venv
+
+/agent-assist-backend/main_agent/.env
+
+
+
+
+
+
+# Compiled output
+/agent-assist-frontend//dist
+/agent-assist-frontend//tmp
+/agent-assist-frontend//out-tsc
+/agent-assist-frontend//bazel-out
+
+# Node
+/agent-assist-frontend//node_modules
+/agent-assist-frontend/npm-debug.log
+/agent-assist-frontend/yarn-error.log
+
+# IDEs and editors
+/agent-assist-frontend/.idea/
+/agent-assist-frontend/.project
+/agent-assist-frontend/.classpath
+/agent-assist-frontend/.c9/
+/agent-assist-frontend/*.launch
+/agent-assist-frontend/.settings/
+/agent-assist-frontend/*.sublime-workspace
+
+# Visual Studio Code
+/agent-assist-frontend/.vscode/*
+/agent-assist-frontend/!.vscode/settings.json
+/agent-assist-frontend/!.vscode/tasks.json
+/agent-assist-frontend/!.vscode/launch.json
+/agent-assist-frontend/!.vscode/extensions.json
+/agent-assist-frontend/.history/*
+
+# Miscellaneous
+/agent-assist-frontend//.angular/cache
+/agent-assist-frontend/.sass-cache/
+/agent-assist-frontend//connect.lock
+/agent-assist-frontend//coverage
+/agent-assist-frontend//libpeerconnection.log
+/agent-assist-frontend/testem.log
+/agent-assist-frontend//typings
+
+# System files
+/agent-assist-frontend/.DS_Store
+/agent-assist-frontend/Thumbs.db
+
+
+
+
+# Python-generated files
+/agent-assist-human-backend/__pycache__/
+/agent-assist-human-backend/*.py[oc]
+/agent-assist-human-backend/build/
+/agent-assist-human-backend/dist/
+/agent-assist-human-backend/wheels/
+/agent-assist-human-backend/*.egg-info
+
+# Virtual environments
+/agent-assist-human-backend/.venv
+
+/agent-assist-human-backend/main_agent/.env
